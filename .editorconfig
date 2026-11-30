@@ -453,6 +453,9 @@ dotnet_diagnostic.SA1413.severity = none
 
 dotnet_diagnostic.SA1503.severity = none
 
+# SA1504: All accessors should be single-line or multi-line (https://dotnetanalyzers.github.io/StyleCopAnalyzers/SA1504.html)
+dotnet_diagnostic.SA1504.severity = none
+
 dotnet_diagnostic.SA1519.severity = none
 
 dotnet_diagnostic.SA1600.severity = none
